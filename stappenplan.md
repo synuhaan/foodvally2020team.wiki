@@ -6,7 +6,8 @@ hier hebben we gekozen om 'op te splitsen':
 Onno & Jaco heeft een beetje ervaring met PowerBI (daar willen we in werken) en maakt dus daar het begin aan. de rest gaat duidelijk bedenken wat we verder willen.
 <br>Leon & ...
 <br>Sam is bezig met op github opschrijven wat iedereen doet
-
+<br>-----------------------------------------------<br>
+Nu zijn we met 4 mensen aan het kijken naar hoe we bepaalde regels in exel kunnen verwijderen zodat we de data kunnen gebruiken.
 
 # data die we hebben:
 
