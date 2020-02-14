@@ -26,7 +26,7 @@ Dat is nu niet meer nodig, we kunnen gewoon een stukje van de data gebruiken.
 4. verschil in hoeveelheid 
 
 
-#Ideeén om te laten zien:
+# Ideeën om te laten zien:
 (* gezondheid van de koe)
 (* impact op milieu )
 * resultaten en progressie ….
