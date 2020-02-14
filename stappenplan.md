@@ -9,6 +9,7 @@ Onno & Jaco heeft een beetje ervaring met PowerBI (daar willen we in werken) en 
 <br>-----------------------------------------------<br>
 Nu zijn we met 4 mensen aan het kijken naar hoe we bepaalde regels in exel kunnen verwijderen zodat we de data kunnen gebruiken.
 
+Dat is nu niet meer nodig, we kunnen gewoon een stukje van de data gebruiken.
 # data die we hebben:
 
 * Voer per stal
