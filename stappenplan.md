@@ -1,7 +1,7 @@
 # stappenplan
 1. invertariseren bronnen
 2. bedenken wat de outputs moeten worden met data
-
+hier hebben we gekozen om 'op te splitsen', Onno heeft een beetje ervaring met PowerBI (daar willen we in werken) en maakt dus daar het begin aan. de rest gaat duidelijk bedenken wat we verder willen.
 
 # data die we hebben:
 
