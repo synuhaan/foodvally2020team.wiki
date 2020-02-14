@@ -13,12 +13,17 @@ Nu zijn we met 4 mensen aan het kijken naar hoe we bepaalde regels in excel kunn
 Dat is nu niet meer nodig, we kunnen gewoon een stukje van de data gebruiken.
 # data die we hebben:
 
-* Voer per stal
+* Voer per stal 
 * Ingredienten (voer)
 * vultijden
 * dozeertijden per vak
 * maandtotaal per vak
 * plattengrond
+* per hok:
+1. aantal dieren
+2. door de boer aangegeven hoeveelheid voedsel
+3. hoeveel kg er ehct is gegeven
+4. verschil in hoeveelheid 
 
 
 #Ideeén om te laten zien:
