@@ -4,10 +4,11 @@
 hier hebben we gekozen om 'op te splitsen':
 ### Wie doet wat (begin)
 Onno & Jaco heeft een beetje ervaring met PowerBI (daar willen we in werken) en maakt dus daar het begin aan. de rest gaat duidelijk bedenken wat we verder willen.
-<br>Leon & ...
-<br>Sam is bezig met op github opschrijven wat iedereen doet
+<br>Leon & Bas werken het stappenplan verder uit. Marc helpt hierbij en we kijken naar datacombinaties.
+<br>Sam is bezig met op github opschrijven wat iedereen doet, overgestapt op helpen met Power Bi.
+<br>Leon heeft de wiki overgenomen.
 <br>-----------------------------------------------<br>
-Nu zijn we met 4 mensen aan het kijken naar hoe we bepaalde regels in exel kunnen verwijderen zodat we de data kunnen gebruiken.
+Nu zijn we met 4 mensen aan het kijken naar hoe we bepaalde regels in excel kunnen verwijderen zodat we de data kunnen gebruiken.
 
 Dat is nu niet meer nodig, we kunnen gewoon een stukje van de data gebruiken.
 # data die we hebben:
