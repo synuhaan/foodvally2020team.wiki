@@ -40,4 +40,4 @@ Dat is nu niet meer nodig, we kunnen gewoon een stukje van de data gebruiken.
 
 
 ![](https://media.discordapp.net/attachments/677796765398859797/677888706257879053/JPEG_20200214_154706.jpg?width=901&height=676)
-![](https://media.discordapp.net/attachments/677796765398859797/677932721586307072/IMG_20200214_154751.jpg?width=901&height=676)
+![](https://cdn.discordapp.com/attachments/677796765398859797/677933644224004097/IMG_0395.JPG)
