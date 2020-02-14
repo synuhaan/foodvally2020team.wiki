@@ -1,6 +1,6 @@
 # stappenplan
 1. invertariseren bronnen
-bedenken wat de outputs m1. oeten worden met data
+2. bedenken wat de outputs moeten worden met data
 
 
 # data die we hebben:
@@ -11,3 +11,7 @@ bedenken wat de outputs m1. oeten worden met data
 * dozeertijden per vak
 * maandtotaal per vak
 * plattengrond
+
+
+#Ideeén om te laten zien:
+medicijngebruik
