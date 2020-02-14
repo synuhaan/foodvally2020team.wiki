@@ -32,6 +32,6 @@ Dat is nu niet meer nodig, we kunnen gewoon een stukje van de data gebruiken.
 ** ( resultaten en progressie )
 ** ( verschil ik kg van gepland & gegeven per dag )
 ** ( het % van dat verschil )
-[*] hoeveelheid kg per koe / afhankelijk van de levertijd van het eten
-[*] Totaal voer per stal / afwijking hiervan
-[*] verhouding stro / brokken
+* hoeveelheid kg per koe / afhankelijk van de levertijd van het eten
+* Totaal voer per stal / afwijking hiervan
+* verhouding stro / brokken
