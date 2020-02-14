@@ -22,16 +22,8 @@ Dat is nu niet meer nodig, we kunnen gewoon een stukje van de data gebruiken.
 
 
 #Ideeén om te laten zien:
-* medicijngebruik vermindering
-* dierengezondheid
-* dierwelzijn
-* gezondheid van de boer
-* werklast van de boer
-* impact op milieu
-* prijsinformatie voerrecepten o.b.v. grondstofprijzen
-* eigen voorraad
-* resultaten en progressie
-* recept per hok
-* uitgevoerde kilo's per hok
-* verschil ik kg van gepland & gegeven 
+(* gezondheid van de koe)
+(* impact op milieu )
+* resultaten en progressie ….
+* verschil ik kg van gepland & gegeven per dag
 * het % van dat verschil
