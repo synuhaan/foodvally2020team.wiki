@@ -14,4 +14,16 @@
 
 
 #Ideeén om te laten zien:
-medicijngebruik
+* medicijngebruik vermindering
+* dierengezondheid
+* dierwelzijn
+* gezondheid van de boer
+* werklast van de boer
+* impact op milieu
+* prijsinformatie voerrecepten o.b.v. grondstofprijzen
+* eigen voorraad
+* resultaten en progressie
+* recept per hok
+* uitgevoerde kilo's per hok
+* verschil ik kg van gepland & gegeven 
+* % van dat verschil
