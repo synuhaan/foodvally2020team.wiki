@@ -38,6 +38,8 @@ Dat is nu niet meer nodig, we kunnen gewoon een stukje van de data gebruiken.
 * ( verschil ik kg van gepland & gegeven per dag )
 * ( het % van dat verschil )
 
+https://media.discordapp.net/attachments/677796765398859797/677888706257879053/JPEG_20200214_154706.jpg?width=901&height=676
 
+![](https://media.discordapp.net/attachments/677796765398859797/677888706257879053/JPEG_20200214_154706.jpg?width=901&height=676)
 
 ![](file:///C:/Users/samnu/Downloads/JPEG_20200214_154706.jpg)
