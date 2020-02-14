@@ -22,7 +22,7 @@ Dat is nu niet meer nodig, we kunnen gewoon een stukje van de data gebruiken.
 * per hok:
 1. aantal dieren
 2. door de boer aangegeven hoeveelheid voedsel
-3. hoeveel kg er ehct is gegeven
+3. hoeveel kg er echt is gegeven
 4. verschil in hoeveelheid 
 
 
