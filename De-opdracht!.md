@@ -6,3 +6,5 @@ geïnventariseerd of middels brainstorm zouden kunnen worden opgesteld. Output c
 ‘diergezondheid’, ‘dierwelzijn’, ‘medicijngebruik vermindering’, ‘gezondheid van de boer’, ‘werklast van de
 boer’, ‘impact op milieu’, ‘prijsinformatie voerrecepten o.b.v. grondstofprijzen en eigen voorraad’ en
 ‘resultaten en progressie’.
+
+_Einddoel: welke data is aanwezig en welke data of datacombinasties kunnen interessant zijn_
