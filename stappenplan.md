@@ -4,8 +4,8 @@
 hier hebben we gekozen om 'op te splitsen':
 ### Wie doet wat (begin)
 Onno & Jaco heeft een beetje ervaring met PowerBI (daar willen we in werken) en maakt dus daar het begin aan. de rest gaat duidelijk bedenken wat we verder willen.
-Leon & ...
-Sam is bezig met op github opschrijven wat iedereen doet
+<br>Leon & ...
+<br>Sam is bezig met op github opschrijven wat iedereen doet
 
 
 # data die we hebben:
@@ -31,4 +31,4 @@ Sam is bezig met op github opschrijven wat iedereen doet
 * recept per hok
 * uitgevoerde kilo's per hok
 * verschil ik kg van gepland & gegeven 
-* % van dat verschil
+* het % van dat verschil
