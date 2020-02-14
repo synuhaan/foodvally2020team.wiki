@@ -18,7 +18,7 @@ Dat is nu niet meer nodig, we kunnen gewoon een stukje van de data gebruiken.
 * vultijden
 * dozeertijden per vak
 * maandtotaal per vak
-* plattengrond
+* plattegrond
 * per hok:
 1. aantal dieren
 2. door de boer aangegeven hoeveelheid voedsel
